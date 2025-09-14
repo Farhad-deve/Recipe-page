@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Recipe page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+  
+  <style>
+    .attribution { font-size: 11px; text-align: center; position: fixed; bottom: 2px; left: 2px; ;}
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main class="recipe-box">
+    <img src="assets/images/image-omelette.jpeg" alt="" class="omlette">
+    <section>
+      <h1 class="font-f-young font-w-400">Simple Omlette Recipe</h1>
+      <p class="font-f-outfit color-s-600">An easy and quick dish, perfect for any meal. This classic omlette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+    </section>
+
+    <section class="p-time mar-2-0">
+      <h2 class="color-r-800 font-f-outfit mar-0">Preparation time</h2>
+      <ul class="font-f-outfit d-flex flex-column gap-1">
+        <li class="color-s-600 p-left-1 font-w-700">Total: <span class="color-s-600 font-w-400"> Approximately 10 minutes</span></li>
+        <li class="color-s-600 p-left-1 font-w-700">Preparation: <span class="color-s-600 font-w-400"> 5 minutes</span></li>
+        <li class="color-s-600 p-left-1 font-w-700">Cooking: <span class="color-s-600 font-w-400"> 5 minutes</span></li>
+      </ul>
+    </section>
+
+    <section class="bor-bot-1 mar-2-0">
+      <h1 class="color-b-800 font-f-young font-w-400">Ingredients</h1>
+      <ul class="font-f-outfit d-flex gap-1 flex-column">
+        <li class="p-left-1 color-s-600">2-3 large eggs</li>
+        <li class="p-left-1 color-s-600">Salt, to taste</li>
+        <li class="p-left-1 color-s-600">Pepper, to taste</li>
+        <li class="p-left-1 color-s-600">1 tablespoon of butter or oil</li>
+        <li class="p-left-1 color-s-600">Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+      </ul>
+    </section>
+
+    <section class="bor-bot-1 mar-2-0">
+      <h1 class="color-b-800 font-f-young font-w-400">Instructions</h1>
+      <ol class="d-flex gap-1 flex-column font-f-outfit">
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Beat the eggs: </span> <span class="color-s-600 font-w-400"> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</span></li>
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Heat the pan: </span> <span class="color-s-600 font-w-400"> Place a non-stick frying pan over medium heat and add butter or oil.</span></li>
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Cook the omlette: </span> <span class="color-s-600 font-w-400"> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</span></li>
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Add fillings (optional):</span> <span class="color-s-600 font-w-400"> When the eggs bagin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omlette.</span></li>
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Fold and serve: </span> <span class="color-s-600 font-w-400"> As the omlette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</span></li>
+        <li class="color-b-800 p-left-1"><span class="color-s-600 font-w-700">Enjoy: </span><span class="color-s-600 font-w-400">Serve hot, with additional salt and pepper if needed.</span></li>
+      </ol>
+    </section>
+
+    <section>
+      <h1 class="font-f-young color-b-800 font-w-400">Nutrition</h1>
+      <p class="color-s-600 font-f-outfit">The table below shows nutritional values per serving without the additional fillings.</p>
+      <table class="font-f-outfit">
+        <tr class="bor-bot-1">
+          <td class="color-s-600">Calories</td>
+          <td class="color-b-800 font-w-600">277kcal</td>
+        </tr>
+        
+        <tr class="bor-bot-1">
+          <td class="color-s-600">Carbs</td>
+          <td class="color-b-800 font-w-600">0g</td>
+        </tr>
+
+        <tr class="bor-bot-1">
+          <td class="color-s-600">Protein</td>
+          <td class="color-b-800 font-w-600">20g</td>
+        </tr>
+
+        <tr class="bor-bot-1">
+          <td class="color-s-600">Fat</td>
+          <td class="color-b-800 font-w-600">22g</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+  
+  <div class="attribution font-f-outfit">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Farhad-deve">Farhad</a>.
+  </div>
+</body>
+</html>
